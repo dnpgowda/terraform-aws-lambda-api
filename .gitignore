@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Sensitive files
+*.tfvars
+*.pem
+
+# Lambda build
+lambda.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
